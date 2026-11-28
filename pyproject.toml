@@ -51,8 +51,8 @@ test = [
   "pytest-asyncio>=1.5.0",
 ]
 lint = [
-  "ruff>=0.17.5",
-  "ty>=0.0.104",
+  "ruff>=0.17.6",
+  "ty>=0.0.107",
   "bandit>=1.7.0",
   "vulture>=2.14",
   "pyupgrade>=3.22.0",
