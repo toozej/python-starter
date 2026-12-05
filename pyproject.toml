@@ -52,7 +52,7 @@ test = [
 ]
 lint = [
   "ruff>=0.17.6",
-  "ty>=0.0.107",
+  "ty>=0.0.112",
   "bandit>=1.7.0",
   "vulture>=2.14",
   "pyupgrade>=3.22.0",
